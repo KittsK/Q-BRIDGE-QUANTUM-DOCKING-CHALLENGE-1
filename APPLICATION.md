@@ -4,6 +4,42 @@ Paste-ready copy for the 2026 Quantum Applications Hackathon application page
 (qBraid × National Quantum Algorithm Center × Polsky Center), Challenge 1 —
 Improving drug discovery.
 
+**Use the first version below.** The longer ones are kept in case the form allows
+more room, or for a follow-up submission.
+
+---
+
+## Primary version (~230 words)
+
+**Quantum-formulated molecular docking for hit identification**
+
+Hit identification turns on a property that is hard to predict and expensive to
+measure: how strongly, and in what geometry, a molecule binds its target. We change
+that property's mathematical form. Rather than searching a pocket continuously and
+hoping the optimiser escapes local minima, we discretise the binding site into a graph
+of favourable nodes and ask which ligand atom belongs on which node. Docking becomes a
+**QUBO**, which maps exactly onto an **Ising Hamiltonian** — the native input of
+quantum annealers and QAOA. We verified that transform to 7×10⁻¹⁵, and built the force
+field from scratch in NumPy so every term is auditable rather than hidden in a docking
+binary.
+
+Applied to **CDK2** — a kinase that keeps tumour cells dividing even when CDK4/6
+inhibitors work — and to **South African natural products (SANCDB)**, the pipeline was
+validated against an experimental answer first: ATP re-docked blind into its own
+crystal structure landed **0.49 Å** from the observed pose, against a 2.0 Å literature
+bar. It then ranked 294 compounds, 59 reaching hinge hydrogen-bonding distance.
+
+**qBraid made the quantum half real.** Through its Composer environment and credits we
+ran a 12-qubit instance of the docking Hamiltonian as QAOA on **IQM Garnet**, a
+superconducting QPU. Mean energy **+295 against +784** for random sampling — genuine
+algorithmic signal on noisy hardware.
+
+We claim no speedup: classical tabu search wins 25/25 at 54 variables, and we report
+it. The case is scaling — ligand torsions and receptor flexibility push the problem
+into thousands of variables while the solver stays a one-line swap. Roadmap: grow the
+problem, validate in a CDK2 kinase assay and DUD-E benchmarks, then publish the
+crossover curve wherever it falls.
+
 ---
 
 ## Long version (~450 words)
