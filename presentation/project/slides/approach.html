@@ -1,0 +1,22 @@
+<section id="approach" class="hdr mist" data-transition="fade">
+<p class="runhead">Quantum molecular docking for CDK2<span class="pg">02</span></p>
+<p class="eyebrow">The approach</p>
+<h2>Docking, rewritten as an Ising problem</h2>
+<div class="split" style="margin-top:34px">
+<div class="col-text">
+<ol class="steps">
+<li>Cut the binding pocket into favourable grid points — the <b>nodes</b>.</li>
+<li>Treat the ligand's anchor atoms as nodes too.</li>
+<li>One binary variable: <b>x(i,a) = 1</b> when atom <i>i</i> sits on node <i>a</i>.</li>
+<li>Put the physics in the couplings — penalise any placement that stretches the molecule.</li>
+</ol>
+<div class="callout" style="margin-top:28px">
+<p>The result is a <b>quadratic assignment problem</b> — NP-hard, and already in the form annealing hardware reads natively.</p>
+</div>
+</div>
+<div class="col-fig">
+<div class="panel"><img src="/_blob/25c1eaac782b9103fb7cc738b0d5a402" alt="Diagram mapping the CDK2 binding pocket onto graph nodes and ligand atoms onto binary decision variables in a QUBO" style="width:736px;height:470px;object-fit:contain"></div>
+</div>
+</div>
+<aside>This is the technical core — take it slowly. The key move is turning a continuous geometry problem into a discrete one. Classical docking slides the molecule around continuously; here we pick a set of pocket points and ask which atom belongs on which point. That turns geometry into combinatorics, which is the only kind of problem an annealer can take. Emphasise the couplings: they are not bookkeeping, they encode whether a placement preserves the molecule's real internal distances. In our instances that is 54 binary variables with about 1,022 geometry couplings — a nearly fully connected problem graph.</aside>
+</section>

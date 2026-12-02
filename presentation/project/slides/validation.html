@@ -1,0 +1,20 @@
+<section id="validation" class="hdr mist" data-transition="fade">
+<p class="runhead">Quantum molecular docking for CDK2<span class="pg">04</span></p>
+<p class="eyebrow">Validation</p>
+<h2>Recovering an answer we already know</h2>
+<div class="split" style="margin-top:34px">
+<div class="col-text">
+<div class="stat-xl">0.49 Å</div>
+<div class="stat-label">Top-ranked pose versus the crystallographic ATP position.<br>The accepted threshold in the literature is 2.0 Å.</div>
+<ul class="points" style="margin-top:28px">
+<li>ATP deleted from 1HCK, re-docked blind from <b>3,000</b> random orientations.</li>
+<li>The <b>lowest-energy</b> pose was also the most accurate.</li>
+<li>Contacts recovered the textbook CDK2 site — Leu83 hinge, Ile10, Val18, Ala31, Lys33, Asp145.</li>
+</ul>
+</div>
+<div class="col-fig">
+<div class="panel"><img src="/_blob/270bda61fecdbc04b8c49478fbcf56e6" alt="Scatter plot of docking energy against RMSD, forming a funnel that converges on the crystallographic pose" style="width:700px;height:470px;object-fit:contain"></div>
+</div>
+</div>
+<aside>Spend the most time here. The logic is simple, so say it plainly: before ranking a single unknown compound, we checked whether the scoring function can find an answer we already know. We deleted ATP from the crystal structure, threw it back from three thousand random orientations, and the best-scoring pose landed half an angstrom from where crystallography says it sits. Two details carry extra weight. The lowest-energy pose also being the most accurate means the energy function discriminates rather than getting lucky. And the contact residues were never tuned for — they came out matching the known site on their own. If asked for an independent check: against the Vina scoring function on identical poses, Spearman rho is +0.42 across all 294 compounds.</aside>
+</section>

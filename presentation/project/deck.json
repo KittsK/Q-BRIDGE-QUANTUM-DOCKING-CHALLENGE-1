@@ -1,0 +1,50 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-02T09:00:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "Quantum-Formulated Molecular Docking for Hit Identification",
+  "order": [
+    "cover",
+    "problem",
+    "approach",
+    "quantum-case",
+    "validation",
+    "results",
+    "hardware",
+    "roadmap"
+  ],
+  "sections": {
+    "s1": {
+      "description": "The property that gates hit identification, the CDK2 target, and how docking is rewritten as an Ising problem.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Why the QUBO formulation is a plausible route to quantum advantage, and what we actually measured.",
+      "start": "quantum-case"
+    },
+    "s3": {
+      "description": "Validation against an experimental structure, the ranked hits, and the QAOA run on IQM Garnet via qBraid.",
+      "start": "validation"
+    },
+    "s4": {
+      "description": "The roadmap to develop, validate and scale, with decision gates and the limits of what we claim.",
+      "start": "roadmap"
+    }
+  },
+  "faces": {
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    }
+  },
+  "designSystems": []
+}

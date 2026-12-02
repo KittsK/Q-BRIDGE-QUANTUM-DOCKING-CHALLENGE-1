@@ -1,0 +1,42 @@
+<section id="roadmap" class="hdr mist" data-transition="fade">
+<p class="runhead">Quantum molecular docking for CDK2<span class="pg">07</span></p>
+<p class="eyebrow">Research roadmap</p>
+<h2>Develop, validate, scale</h2>
+<div class="horizons" style="margin-top:34px;margin-bottom:28px">
+<div class="horizon">
+<div class="when">Phase 1 · 0–6 months</div>
+<h3>Develop</h3>
+<ul>
+<li>Add ligand torsional freedom, so flexibility is searched rather than approximated.</li>
+<li>Variable count grows from 54 toward 10³ — the regime that motivates the hardware.</li>
+<li>Extend the objective toward <b>ADMET</b> — desolvation and polar burial from the same QUBO.</li>
+<li><b>Gate:</b> reproduce the 0.49 Å control.</li>
+</ul>
+</div>
+<div class="horizon">
+<div class="when">Phase 2 · 6–18 months</div>
+<h3>Validate</h3>
+<ul>
+<li><b>In-vitro CDK2 kinase assay</b> on the top hinge-binders. This is the real test.</li>
+<li>Enrichment benchmarks on DUD-E decoy sets.</li>
+<li>Publish the quantum–classical <b>crossover curve</b>, wherever it falls.</li>
+<li><b>Gate:</b> one assay-confirmed binder.</li>
+</ul>
+</div>
+<div class="horizon">
+<div class="when">Phase 3 · 18 months +</div>
+<h3>Scale</h3>
+<ul>
+<li>Swap the solver to a D-Wave annealer — one line, same Hamiltonian.</li>
+<li>Selectivity across CDK2, CDK1 and CDK9 inside one objective.</li>
+<li>Extend to the full SANCDB library and other African databases.</li>
+<li><b>Gate:</b> a size where quantum matches tabu on time-to-solution.</li>
+</ul>
+</div>
+</div>
+<div class="scope">
+<div class="lbl">What we<br>do not claim</div>
+<p>A quantum speedup — classical solvers still win at this size, and we report that. That the screen itself was quantum. Or a drug: these are predictions, and the assay is what comes next.</p>
+</div>
+<aside>The roadmap answers the third criterion directly, so signpost the three words. Phase 1 is where the problem becomes big enough to be interesting — every bit of added physical realism multiplies the variable count, and that is the honest path to quantum relevance, not bigger compound libraries. Phase 2 is what makes it science rather than computation; selectivity against other CDKs is the known clinical hurdle, which is why it appears in phase 3. Phase 3 is where the formulation pays off, because the solver is a swappable component. Read the bottom strip out loud rather than skipping it: every line is something a diligent judge could find by opening our data, and saying it first turns a vulnerability into evidence of integrity.</aside>
+</section>

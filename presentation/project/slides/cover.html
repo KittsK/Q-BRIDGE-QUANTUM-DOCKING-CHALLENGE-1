@@ -1,0 +1,66 @@
+<section id="cover" class="navy spread" data-transition="fade">
+<svg viewBox="0 0 700 700" width="700" height="700" aria-label="Abstract motif: a molecular ring structure on the left, its atoms linked by faint lines to a square lattice of qubits on the right" style="position:absolute;right:104px;top:190px">
+<defs>
+<radialGradient id="cvGlow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#C16A38" stop-opacity="0.30"/>
+<stop offset="1" stop-color="#C16A38" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<ellipse cx="350" cy="350" rx="340" ry="320" fill="url(#cvGlow)"/>
+<g stroke="#5B7D93" stroke-width="2.5" stroke-opacity="0.75" fill="none">
+<path d="M285 300 L242 374 L158 374 L115 300 L158 226 L242 226 Z"/>
+<path d="M285 300 L352 262 L338 180 L256 166 L242 226"/>
+<path d="M158 374 L146 462 L212 520"/>
+<path d="M115 300 L46 318"/>
+<path d="M256 166 L238 92"/>
+</g>
+<g stroke="#A8BABF" stroke-width="1.6" stroke-opacity="0.38" fill="none">
+<path d="M242 226 L430 200"/>
+<path d="M285 300 L430 330"/>
+<path d="M212 520 L430 460"/>
+<path d="M338 180 L560 200"/>
+<path d="M146 462 L430 460"/>
+</g>
+<g stroke="#DAC68B" stroke-width="2" stroke-opacity="0.55" fill="none">
+<path d="M430 200 L560 200 L690 200"/>
+<path d="M430 330 L560 330 L690 330"/>
+<path d="M430 460 L560 460 L690 460"/>
+<path d="M430 200 L430 330 L430 460"/>
+<path d="M560 200 L560 330 L560 460"/>
+<path d="M690 200 L690 330 L690 460"/>
+<path d="M430 200 L560 330 L690 460"/>
+<path d="M690 200 L560 330 L430 460"/>
+</g>
+<g fill="#DAC68B">
+<circle cx="430" cy="200" r="13"/><circle cx="560" cy="200" r="13"/><circle cx="690" cy="200" r="13"/>
+<circle cx="430" cy="330" r="13"/><circle cx="560" cy="330" r="13"/><circle cx="690" cy="330" r="13"/>
+<circle cx="430" cy="460" r="13"/><circle cx="560" cy="460" r="13"/><circle cx="690" cy="460" r="13"/>
+</g>
+<g fill="#C16A38">
+<circle cx="560" cy="330" r="21" fill-opacity="0.35"/>
+<circle cx="430" cy="200" r="21" fill-opacity="0.35"/>
+<circle cx="690" cy="460" r="21" fill-opacity="0.35"/>
+</g>
+<g fill="#E8E8E8">
+<circle cx="285" cy="300" r="12"/><circle cx="242" cy="374" r="12"/><circle cx="158" cy="374" r="12"/>
+<circle cx="115" cy="300" r="12"/><circle cx="158" cy="226" r="12"/><circle cx="242" cy="226" r="12"/>
+<circle cx="352" cy="262" r="12"/><circle cx="338" cy="180" r="12"/><circle cx="256" cy="166" r="12"/>
+<circle cx="146" cy="462" r="12"/><circle cx="212" cy="520" r="12"/>
+</g>
+<g fill="#C16A38">
+<circle cx="46" cy="318" r="14"/><circle cx="238" cy="92" r="14"/>
+</g>
+</svg>
+<div>
+<p class="eyebrow">2026 Quantum Applications Hackathon · Challenge 1 · Improving drug discovery</p>
+<div class="cover-rule"></div>
+<h1 style="max-width:1020px">Quantum-formulated molecular docking for hit identification</h1>
+<p class="lead" style="margin-top:36px;max-width:960px">Predicting binding affinity and pose by casting docking as an Ising Hamiltonian — validated against an experimental structure, and run on a real quantum processor via <b style="color:var(--sand)">qBraid</b>.</p>
+</div>
+<div class="statrow">
+<div><div class="n">0.49 Å</div><div class="k">redocking accuracy against<br>the crystallographic pose</div></div>
+<div><div class="n">294</div><div class="k">natural products<br>screened and ranked</div></div>
+<div><div class="n">12 qubits</div><div class="k">the same Hamiltonian run<br>on IQM Garnet</div></div>
+</div>
+<aside>Open with the problem, not the technology. The property we predict is binding affinity and pose — the gate a compound passes before its ADMET profile is even worth measuring. Say that scope out loud early: we are not claiming ADMET prediction, and a quantum-literate panel will reward the precision. CDK2 is a cell-cycle kinase cancer cells depend on; SANCDB is a South African natural-product library that global screening has barely touched. The motif on the right is the whole project in one picture: a molecule on the left, a lattice of qubits on the right, and faint lines mapping one onto the other. The three numbers along the bottom are the spine of the talk — the pipeline is validated, it produced a ranked hit list, and the same mathematics ran on real quantum hardware. Say the 0.49 Å number out loud here; it is what makes everything after it credible.</aside>
+</section>

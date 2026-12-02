@@ -1,0 +1,75 @@
+<section id="hardware" class="hdr navy" data-transition="fade">
+<p class="runhead">Quantum molecular docking for CDK2<span class="pg">06</span></p>
+<p class="eyebrow">Real quantum hardware</p>
+<h2>The same Hamiltonian, on a real QPU</h2>
+<div class="split" style="margin-top:34px">
+<div class="col-fig" style="flex:none;width:470px">
+<svg viewBox="0 0 470 620" width="470" height="620" aria-label="Illustration of a dilution refrigerator: stacked gold cooling plates of decreasing size, linked by rods and copper wiring, with the quantum processor chip glowing at the bottom">
+<defs>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#8E7233"/><stop offset="0.35" stop-color="#DAC68B"/>
+<stop offset="0.7" stop-color="#C4AC6B"/><stop offset="1" stop-color="#8E7233"/>
+</linearGradient>
+<radialGradient id="chipGlow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#C16A38" stop-opacity="0.75"/>
+<stop offset="1" stop-color="#C16A38" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<ellipse cx="235" cy="560" rx="200" ry="120" fill="url(#chipGlow)"/>
+<g stroke="#8E7233" stroke-width="2" stroke-opacity="0.8">
+<path d="M78 70 L95 500" fill="none"/>
+<path d="M392 70 L375 500" fill="none"/>
+<path d="M160 70 L168 520" fill="none"/>
+<path d="M310 70 L302 520" fill="none"/>
+</g>
+<g stroke="#C16A38" stroke-width="2.5" stroke-opacity="0.8" fill="none">
+<path d="M120 86 C 95 150, 150 180, 128 250"/>
+<path d="M350 86 C 375 150, 320 180, 342 250"/>
+<path d="M145 182 C 120 240, 175 275, 152 340"/>
+<path d="M325 182 C 350 240, 295 275, 318 340"/>
+<path d="M175 282 C 158 330, 200 360, 185 425"/>
+<path d="M295 282 C 312 330, 270 360, 285 425"/>
+</g>
+<g fill="url(#plate)" stroke="#6F5A28" stroke-width="1.5">
+<rect x="25" y="62" width="420" height="16" rx="5"/>
+<rect x="50" y="162" width="370" height="15" rx="5"/>
+<rect x="80" y="262" width="310" height="14" rx="5"/>
+<rect x="113" y="357" width="244" height="13" rx="5"/>
+<rect x="147" y="442" width="176" height="12" rx="4"/>
+<rect x="177" y="517" width="116" height="11" rx="4"/>
+</g>
+<g fill="#DAC68B" fill-opacity="0.55">
+<ellipse cx="235" cy="62" rx="210" ry="9"/>
+<ellipse cx="235" cy="162" rx="185" ry="8"/>
+<ellipse cx="235" cy="262" rx="155" ry="7"/>
+<ellipse cx="235" cy="357" rx="122" ry="7"/>
+<ellipse cx="235" cy="442" rx="88" ry="6"/>
+<ellipse cx="235" cy="517" rx="58" ry="5"/>
+</g>
+<rect x="196" y="548" width="78" height="52" rx="6" fill="#17395B" stroke="#A8BABF" stroke-width="2.5"/>
+<g fill="#A8BABF" fill-opacity="0.9">
+<rect x="208" y="560" width="22" height="7" rx="2"/>
+<rect x="240" y="560" width="22" height="7" rx="2"/>
+<rect x="208" y="574" width="22" height="7" rx="2"/>
+<rect x="240" y="574" width="22" height="7" rx="2"/>
+</g>
+<circle cx="235" cy="574" r="30" fill="none" stroke="#C16A38" stroke-width="2" stroke-opacity="0.6"/>
+</svg>
+</div>
+<div class="col-text">
+<p>A 12-qubit instance of the docking Hamiltonian, run as a QAOA circuit on <b>IQM Garnet</b> — a 20-qubit superconducting processor — submitted through <b style="color:var(--sand)">qBraid</b>.</p>
+<table style="margin-top:28px">
+<tr><th width="42%">Quantity</th><th width="24%">Value</th><th width="34%">What it means</th></tr>
+<tr><td>Exact ground state</td><td>−373.796</td><td>Brute-forced over 4,096 states</td></tr>
+<tr><td>QAOA, noiseless simulator</td><td>−373.686</td><td>Best of 256 shots</td></tr>
+<tr><td>QAOA, IQM Garnet</td><td>−373.686</td><td>Hardware matched the simulator</td></tr>
+<tr><td>Mean energy on hardware</td><td>+295</td><td>Random guessing gives +784</td></tr>
+</table>
+<div class="callout" style="margin-top:30px">
+<p><b>The mean matters more than the best.</b> At +295 against +784, the circuit is genuinely steering toward good docking configurations — not returning noise.</p>
+</div>
+<p style="font-size:21px;margin-top:24px;color:#7D93A5">qBraid Composer → Amazon Braket → IQM Garnet · job aws:iqm:qpu:garnet-09f9 · 222 gates · depth 189 · 256 shots · 3.76 s · 67 credits</p>
+</div>
+</div>
+<aside>Credit qBraid explicitly here: its Composer environment and credit system are what turned a formulation into a demonstration — a small team got a real circuit onto a real QPU in under four seconds of machine time for sixty-seven credits. Then be precise about what this is and is not. It is not a docked compound and not a binding energy — the number is a dimensionless optimisation objective, and most of its magnitude is constraint bookkeeping, so never put it beside a kcal/mol score. What it proves is that the formulation genuinely runs on quantum hardware. The illustration is a dilution refrigerator: the gold plates are successive cooling stages that take the chip at the bottom to about fifteen millikelvin, colder than deep space. If asked why only 12 qubits when the full problem is 54: it would fit the chip on qubit count, but the coupling graph is nearly complete and needs roughly 6,400 two-qubit gates after routing, which at today's error rates returns noise.</aside>
+</section>

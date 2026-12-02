@@ -1,0 +1,71 @@
+<section id="problem" class="hdr" data-transition="fade">
+<p class="runhead">Quantum molecular docking for CDK2<span class="pg">01</span></p>
+<p class="eyebrow">The problem</p>
+<h2>The property that gates every hit list</h2>
+<div class="split" style="margin-top:26px">
+<div class="col-text">
+<p class="lead">Hit identification turns on one hard-to-predict property: <b>how strongly, and in what geometry, a molecule binds.</b></p>
+<ul class="points" style="margin-top:20px">
+<li><b>The property.</b> Binding affinity and pose — the gate a compound passes before ADMET is worth measuring.</li>
+<li><b>The target.</b> CDK2 keeps tumour cells dividing even when CDK4/6 inhibitors are working.</li>
+<li><b>The library.</b> SANCDB — South African natural products, barely touched by global screening.</li>
+<li><b>The bottleneck.</b> The best pose hides in a landscape full of local minima.</li>
+</ul>
+</div>
+<div class="col-fig">
+<svg viewBox="0 0 640 540" width="480" height="406" aria-label="Illustration of a cluster of tumour cells, with one cell caught in the middle of division into two daughter cells">
+<defs>
+<radialGradient id="memb" cx="0.38" cy="0.32" r="0.78">
+<stop offset="0" stop-color="#F0D9C8"/><stop offset="1" stop-color="#DCB89C"/>
+</radialGradient>
+<radialGradient id="membD" cx="0.38" cy="0.32" r="0.78">
+<stop offset="0" stop-color="#F6E6D6"/><stop offset="1" stop-color="#E0BE9F"/>
+</radialGradient>
+</defs>
+<g stroke="#B5805E" stroke-width="2.5">
+<ellipse cx="150" cy="140" rx="96" ry="80" fill="url(#memb)" transform="rotate(-12 150 140)"/>
+<ellipse cx="500" cy="140" rx="86" ry="72" fill="url(#memb)" transform="rotate(14 500 140)"/>
+<ellipse cx="552" cy="350" rx="80" ry="70" fill="url(#memb)" transform="rotate(-8 552 350)"/>
+<ellipse cx="120" cy="400" rx="90" ry="76" fill="url(#memb)" transform="rotate(18 120 400)"/>
+<ellipse cx="330" cy="470" rx="96" ry="66" fill="url(#memb)" transform="rotate(-6 330 470)"/>
+</g>
+<g fill="#C16A38">
+<ellipse cx="150" cy="140" rx="36" ry="31" transform="rotate(-12 150 140)"/>
+<ellipse cx="500" cy="140" rx="32" ry="28" transform="rotate(14 500 140)"/>
+<ellipse cx="552" cy="350" rx="30" ry="27" transform="rotate(-8 552 350)"/>
+<ellipse cx="120" cy="400" rx="34" ry="29" transform="rotate(18 120 400)"/>
+<ellipse cx="330" cy="470" rx="33" ry="26"/>
+</g>
+<g fill="#7B441F" fill-opacity="0.75">
+<circle cx="160" cy="133" r="9"/><circle cx="507" cy="134" r="8"/>
+<circle cx="558" cy="344" r="8"/><circle cx="128" cy="394" r="8"/><circle cx="337" cy="465" r="8"/>
+</g>
+<g stroke="#A8552A" stroke-width="3" stroke-opacity="0.9">
+<ellipse cx="258" cy="265" rx="92" ry="86" fill="url(#membD)"/>
+<ellipse cx="402" cy="265" rx="92" ry="86" fill="url(#membD)"/>
+</g>
+<g stroke="#C16A38" stroke-width="2" stroke-opacity="0.55" fill="none">
+<path d="M196 218 L330 265 L196 312"/>
+<path d="M464 218 L330 265 L464 312"/>
+</g>
+<g fill="#7B441F">
+<rect x="306" y="228" width="16" height="7" rx="3"/>
+<rect x="338" y="243" width="16" height="7" rx="3"/>
+<rect x="306" y="258" width="16" height="7" rx="3"/>
+<rect x="338" y="273" width="16" height="7" rx="3"/>
+<rect x="306" y="288" width="16" height="7" rx="3"/>
+</g>
+<g fill="none" stroke="#B5805E" stroke-width="2" stroke-opacity="0.5">
+<path d="M258 179 C 300 160, 360 160, 402 179"/>
+<path d="M258 351 C 300 370, 360 370, 402 351"/>
+</g>
+</svg>
+</div>
+</div>
+<div class="numstrip" style="padding-top:16px">
+<div><div class="n">~10 million</div><div class="k">cancer deaths worldwide in 2024<br>— World Health Organization</div></div>
+<div><div class="n">1 in 6</div><div class="k">of all deaths globally<br>are from cancer</div></div>
+<div><div class="n">1,002</div><div class="k">SANCDB natural products<br>in our working library</div></div>
+</div>
+<aside>Four beats, and the first is the one the challenge asks for. The property is binding affinity and pose — say plainly that this is not ADMET prediction, and that binding is the gate a compound passes first. Why this target: CDK2 is hyperactivated by cyclin E1 overexpression and keeps tumour cells dividing even when CDK4/6 inhibitors are doing their job, which is exactly why it is an active drug-discovery target with inhibitors in early clinical trials. Why this library: SANCDB is African chemical diversity that is under-represented in global screening — the SDG 3 and local-relevance argument. Why it is hard: docking is a search over a landscape full of traps, not a closed-form calculation. The illustration shows a tumour cell caught mid-division, which is the process CDK2 drives. The WHO figures are from the 2026 update of their cancer fact sheet.</aside>
+</section>

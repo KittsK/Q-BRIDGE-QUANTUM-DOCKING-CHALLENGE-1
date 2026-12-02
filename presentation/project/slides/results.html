@@ -1,0 +1,20 @@
+<section id="results" class="hdr" data-transition="fade">
+<p class="runhead">Quantum molecular docking for CDK2<span class="pg">05</span></p>
+<p class="eyebrow">The hits</p>
+<h2>What came out of the screen</h2>
+<table style="margin-top:34px">
+<tr><th width="9%">Rank</th><th width="25%">Compound</th><th width="24%">Score (kcal/mol)</th><th width="24%">Hinge distance</th><th width="18%">Contacts</th></tr>
+<tr><td>1</td><td>SANC00131</td><td>−7.15</td><td>2.29 Å</td><td>12</td></tr>
+<tr><td>2</td><td>SANC00265</td><td>−6.73</td><td>6.55 Å</td><td>7</td></tr>
+<tr><td>3</td><td>SANC00107</td><td>−6.32</td><td>4.01 Å</td><td>15</td></tr>
+<tr><td>4</td><td>SANC00288</td><td>−6.20</td><td>3.04 Å</td><td>15</td></tr>
+<tr><td>5</td><td>SANC00306</td><td>−6.04</td><td>3.25 Å</td><td>8</td></tr>
+</table>
+<p style="margin-top:36px;max-width:1560px"><b>SANC00131 is the standout.</b> Its 2.29 Å reach to Leu83 is a genuine hinge hydrogen bond — the defining feature of an ATP-competitive kinase inhibitor. None of the 294 outscored ATP itself, which is expected: our score rewards size, and ATP is larger than the median compound.</p>
+<div class="numstrip">
+<div><div class="n">294</div><div class="k">compounds ranked<br>in 25 minutes</div></div>
+<div><div class="n">59</div><div class="k">within hydrogen-bonding<br>range of the Leu83 hinge</div></div>
+<div><div class="n">2.29 Å</div><div class="k">best hit's hinge contact —<br>a real hydrogen bond</div></div>
+</div>
+<aside>Lead with the top hit. SANC00131 scores −7.15 kcal/mol and sits 2.29 angstroms from the Leu83 hinge, which is a real hydrogen bond — the defining feature of every ATP-competitive kinase inhibitor. The broader result is that 59 of 294 compounds reach hinge-bonding distance, so the pipeline is finding the right kind of molecule, not just scoring things. Volunteer the ATP comparison before anyone asks: nothing beat ATP on our scale, because interaction energy scales with molecular size and ATP is larger than our median compound. Under the Vina scoring function, which normalises for size, 36 compounds do beat it. These are assay candidates, not drugs.</aside>
+</section>
