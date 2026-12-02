@@ -1,6 +1,6 @@
 # Presentation source
 
-The 8 slides, as published to the Claude Artifact deck.
+The 8 slides of the presentation deck.
 
 `project/deck.json` is the manifest (slide order and sections), `project/deck.css` the
 shared stylesheet, and `project/slides/*.html` one file per slide. Speaker notes are the
