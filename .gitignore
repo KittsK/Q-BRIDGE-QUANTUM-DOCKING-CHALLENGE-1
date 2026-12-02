@@ -10,3 +10,6 @@ __pycache__/
 briefing_filled.html
 results_timing*/
 qaoa_result.json
+
+# local session context, not part of the submission
+CLAUDE.md
