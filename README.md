@@ -1,4 +1,4 @@
-# Quantum-Formulated Molecular Docking for CDK2 Cancer Therapy
+# Quantum-Formulated Molecular Docking for CDK2 — Hit Identification for Cancer Therapy
 
 **2026 Quantum Applications Hackathon · qBraid × National Quantum Algorithm Center × Polsky Center**
 **Challenge 1 — Improving drug discovery**
