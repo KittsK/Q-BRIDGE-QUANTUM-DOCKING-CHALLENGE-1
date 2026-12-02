@@ -1,0 +1,12 @@
+# AutoGrid maps: 44 MB and regenerated in ~3 s by src/autogrid_py.py
+*.map
+old_maps_unverified/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# generated artefacts
+briefing_filled.html
+results_timing*/
+qaoa_result.json

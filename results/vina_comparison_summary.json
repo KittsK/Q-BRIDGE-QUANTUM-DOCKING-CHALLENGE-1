@@ -1,0 +1,27 @@
+{
+  "n_compared": 294,
+  "spearman_rho": 0.424,
+  "spearman_p": 3.115750638497e-14,
+  "kendall_tau": 0.304,
+  "kendall_p": 8.553642810636875e-15,
+  "overlap": {
+    "top_5pct": {
+      "k": 15,
+      "shared": 0,
+      "enrichment_over_random": 0.0
+    },
+    "top_10pct": {
+      "k": 29,
+      "shared": 7,
+      "enrichment_over_random": 2.45
+    },
+    "top_25pct": {
+      "k": 74,
+      "shared": 26,
+      "enrichment_over_random": 1.4
+    }
+  },
+  "vina_failures": 6,
+  "design": "identical conformers and poses; only the scoring function differs",
+  "unbiased_random_subset": null
+}
